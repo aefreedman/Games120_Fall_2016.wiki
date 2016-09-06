@@ -1,5 +1,18 @@
 # JOIN SLACK:
-*gamesut1201fall2016.slack.com*
+_[gamesut1201fall2016.slack.com](gamesut1201fall2016.slack.com)_
 - Use your @nyu.edu email address to sign up.
 - I will use this for class communications
 - Use the desktop and mobile clients https://slack.com/downloads
+
+# RESOURCES
+## Quick Info
+- [Unity cheat sheet](http://radiatoryang.github.io/unity-cheat-sheet/) by Robert Yang and Ramsey Nasser
+- [Catlike Coding] http://catlikecoding.com/unity/tutorials/
+
+## References
+- [Unity Documentation](http://docs.unity3d.com/Manual/index.html)
+- [MSDN C# Reference](https://msdn.microsoft.com/en-us/library/618ayhy6.aspx)
+
+## Community Answers
+- [Unity Answers](http://answers.unity3d.com)
+- [Stack Overflow](http://stackoverflow.com)
