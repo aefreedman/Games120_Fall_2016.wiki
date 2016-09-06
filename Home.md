@@ -7,7 +7,7 @@ _[gamesut1201fall2016.slack.com](gamesut1201fall2016.slack.com)_
 # RESOURCES
 ## Quick Info
 - [Unity cheat sheet](http://radiatoryang.github.io/unity-cheat-sheet/) by Robert Yang and Ramsey Nasser
-- [Catlike Coding] http://catlikecoding.com/unity/tutorials/
+- [Catlike Coding](http://catlikecoding.com/unity/tutorials/)
 
 ## References
 - [Unity Documentation](http://docs.unity3d.com/Manual/index.html)
