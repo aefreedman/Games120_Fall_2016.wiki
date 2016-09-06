@@ -1,5 +1,5 @@
 # JOIN SLACK:
-_[gamesut1201fall2016.slack.com](gamesut1201fall2016.slack.com)_
+_[gamesut1201fall2016.slack.com](http://gamesut1201fall2016.slack.com)_
 - Use your @nyu.edu email address to sign up.
 - I will use this for class communications
 - Use the desktop and mobile clients https://slack.com/downloads
