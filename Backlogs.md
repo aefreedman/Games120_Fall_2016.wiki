@@ -17,3 +17,5 @@ Temp
 [Squareball](https://trello.com/b/UsghcY5E/squareball) @ Tyler
 
 [some satirical "makeover" game] (https://trello.com/b/PIxm44Ij/game-dev-game) -- Caitlin
+
+[Super Pinball (working title)](https://trello.com/b/WBAFXxmO/intro-to-game-dev-kate-smith) --Kate Smith
