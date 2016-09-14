@@ -2,6 +2,8 @@ Temp
 
 [Aaron](https://trello.com/b/PAORvXTY)
 
+[Drop](https://trello.com/b/rOi7jRHN/intro-project-backlog) ~~ Madeline Falacci
+
 [TrumpBall](https://trello.com/b/kQRJCFqS) by Matthew Russo (unfinished obviously)
 
 [Roadie Hero - Nick](https://trello.com/b/EYQM466A) -- Can we all format our entries differently? It sounds like a great idea to me.
