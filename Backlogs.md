@@ -5,3 +5,5 @@ Temp
 [TrumpBall](https://trello.com/b/kQRJCFqS) by Matthew Russo (unfinished obviously)
 
 [Roadie Hero - Nick](https://trello.com/b/EYQM466A) -- Can we all format our entries differently? It sounds like a great idea to me.
+
+[Quarterly War (Working Title)](https://trello.com/b/3hTOMHk2) ~~ Sam Leiman
