@@ -19,3 +19,5 @@ Temp
 [some satirical "makeover" game] (https://trello.com/b/PIxm44Ij/game-dev-game) -- Caitlin
 
 [Super Pinball (working title)](https://trello.com/b/WBAFXxmO/intro-to-game-dev-kate-smith) --Kate Smith
+
+[Star Chasing] (https://trello.com/b/2b8Fn8qE/introtogamedev) - Ben Bello
