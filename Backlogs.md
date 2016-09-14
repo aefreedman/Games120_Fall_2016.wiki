@@ -14,7 +14,7 @@ Temp
 
 [Tarik - No name Shooter Game](https://trello.com/b/eaJmPUHp/shooter-game) -> Tarik Zulfikarpasic
 
-[Climbing/Shooting game](https://trello.com/b/jGwXhAvQ) -- Detmarson Tsao
+[Climbing/Dodging game](https://trello.com/b/jGwXhAvQ) -- Detmarson Tsao
 
 [Squareball](https://trello.com/b/UsghcY5E/squareball) @ Tyler
 
