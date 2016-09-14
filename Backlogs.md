@@ -11,3 +11,5 @@ Temp
 [Quarterly War (Working Title)](https://trello.com/b/3hTOMHk2) ~~ Sam Leiman
 
 [Platformer: The Game](https://trello.com/b/QHmbMwsY/platformer-the-game) // Samuel Hill
+
+[Tarik - No name Shooter Game](https://trello.com/b/eaJmPUHp/shooter-game) -> Tarik Zulfikarpasic
