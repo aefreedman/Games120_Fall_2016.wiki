@@ -12,6 +12,7 @@ _[gamesut1201fall2016.slack.com](http://gamesut1201fall2016.slack.com)_
 ## References
 - [Unity Documentation](http://docs.unity3d.com/Manual/index.html)
 - [MSDN C# Reference](https://msdn.microsoft.com/en-us/library/618ayhy6.aspx)
+- [The Nature of Code](http://natureofcode.com/book/) - Uses [Processing](http://processing.org) and Java, but the code is simple enough to transcribe to C# easily. [Chapter 1 - Vectors](http://natureofcode.com/book/chapter-1-vectors/) is a very good introduction to vectors and linear algebra in a programming context.
 
 ## Community Answers
 - [Unity Answers](http://answers.unity3d.com)
