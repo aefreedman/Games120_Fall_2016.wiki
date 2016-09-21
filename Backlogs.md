@@ -1,7 +1,3 @@
-Temp
-
-[Aaron](https://trello.com/b/PAORvXTY)
-
 [Drop](https://trello.com/b/rOi7jRHN/intro-project-backlog) ~~ Madeline Falacci
 
 [TrumpBall](https://trello.com/b/kQRJCFqS) by Matthew Russo (unfinished obviously)
