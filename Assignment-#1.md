@@ -9,3 +9,5 @@
 [Hellstorm Breakout](https://detmarsontsao.itch.io/hellstorm-breakout) by Detmarson Tsao
 
 [Roadie Hero](https://nichow.itch.io/roadie-hero) by Nicolas Garcia
+
+[The Quarterly War](https://srl447.itch.io/the-quarterly-war) by Sam Leiman
