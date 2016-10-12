@@ -1,3 +1,5 @@
+[BitSlash](https://yungobama.itch.io/bitslash) by Adnan Y. Mutee
+
 [Incoming!](https://camerondhall.itch.io/incoming) by Cameron Hall
 
 [DestructiBALL] (https://miniruss.itch.io/destructiball-gameplay-prototype) by Matthew Russo
@@ -15,3 +17,4 @@
 [squareball](https://tfinz.itch.io/squareball) by Tyler Finley
 
 [Jewel Pinball](https://katesmith.itch.io/jewel-pinball) by Kate Smith
+
