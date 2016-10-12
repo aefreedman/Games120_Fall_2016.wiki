@@ -27,3 +27,5 @@
 [Game about Rain](https://trello.com/b/AV5V65FB) - Jeremy
 
 [Cameron](https://trello.com/b/6GEA34yz)
+
+[baud](https://trello.com/b/2zgOqVEE/intro-to-game-dev) - josh
