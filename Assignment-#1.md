@@ -13,3 +13,5 @@
 [The Quarterly War](https://srl447.itch.io/the-quarterly-war) by Sam Leiman
 
 [squareball](https://tfinz.itch.io/squareball) by Tyler Finley
+
+[Jewel Pinball](https://katesmith.itch.io/jewel-pinball) by Kate Smith
