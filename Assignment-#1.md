@@ -19,3 +19,5 @@
 [Jewel Pinball](https://katesmith.itch.io/jewel-pinball) by Kate Smith
 
 [Dashformer](https://sjtre.itch.io/dashformer) by Samuel Hill
+
+[Tarik's Shooter Game](https://tarikz.itch.io/tariks-shooter-game) by Tarik Z. (My HTML5 version throws threading errors and therefore I submitted only the Standalone version)
