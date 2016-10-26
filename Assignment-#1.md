@@ -27,3 +27,5 @@
 [baud](https://joshmelnick.itch.io/baud1) by Josh Melnick
 
 [PEST](https://grant-wang.itch.io/pest) by Grant Wang
+
+[Drop](https://flan.itch.io/drop) by Madeline Falacci
