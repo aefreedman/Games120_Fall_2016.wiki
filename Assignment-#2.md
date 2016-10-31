@@ -13,3 +13,5 @@
 [Cannonball](https://miniruss.itch.io/cannonball) by Matthew Russo
 
 [Jewel Pinball] (https://katesmith.itch.io/jewel-pinball-audiovisual-prototype) by Kate Smith
+
+[baud](https://joshmelnick.itch.io/baud-av-prototype) by Josh Melnick
