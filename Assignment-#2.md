@@ -28,4 +28,4 @@ NOTE to ARRON: link broken, check web file I sent via slack - Adnan
 
 [knightbash] (https://tfinz.itch.io/knightbash) by Tyler Finley
 
-[RoadieHero] (https://nichow.itch.io/roadie-hero) by Nick Garcia
+[RoadieHero] (https://nichow.itch.io/roadie-hero-2nd-pass) by Nick Garcia
