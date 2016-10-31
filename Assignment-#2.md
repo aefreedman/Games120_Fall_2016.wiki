@@ -29,3 +29,5 @@ NOTE to AARON: link broken, check web file I sent via slack - Adnan
 [knightbash] (https://tfinz.itch.io/knightbash) by Tyler Finley
 
 [RoadieHero] (https://nichow.itch.io/roadie-hero-2nd-pass) by Nick Garcia
+
+[Drop] (https://flan.itch.io/drop-version-2) by Madeline Falacci
