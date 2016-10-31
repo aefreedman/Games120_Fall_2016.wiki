@@ -7,3 +7,5 @@
 [Put Makeup on Your Angry Girlfriend] (https://cat-efalls.itch.io/put-makeup-on-your-angry-girlfriend) by Caitlin Falls
 
 [Tarik's Shooter Game](https://tarikz.itch.io/shooter-game-av-prototype) by Tarik Zulfikarpasic
+
+[The Quarterly War](https://srl447.itch.io/the-quarterly-war-assignment-2) by Sam Leiman
