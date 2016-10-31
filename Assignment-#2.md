@@ -19,7 +19,7 @@
 [Dashformer](https://sjtre.itch.io/dashformer) by Samuel Hill
 
 [BitSlash](https://yungobama.itch.io/bitslash-demo-2-) by Adnan Y. Mutee 
-NOTE to ARRON: link broken, check web file I sent via slack - Adnan 
+NOTE to AARON: link broken, check web file I sent via slack - Adnan 
 
 
 [Star Chasing] (https://bellob.itch.io/star-chasing) by Benjamin Bello (itch.io link doesn't load the HTML build)
