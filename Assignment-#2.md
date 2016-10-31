@@ -17,3 +17,5 @@
 [baud](https://joshmelnick.itch.io/baud-av-prototype) by Josh Melnick
 
 [Dashformer](https://sjtre.itch.io/dashformer) by Samuel Hill
+
+[Star Chasing] (https://bellob.itch.io/star-chasing) by Benjamin Bello (itch.io link doesn't load the HTML build)
