@@ -11,3 +11,5 @@
 [The Quarterly War](https://srl447.itch.io/the-quarterly-war-assignment-2) by Sam Leiman
 
 [Cannonball](https://miniruss.itch.io/cannonball) by Matthew Russo
+
+[Jewel Pinball] (https://katesmith.itch.io/jewel-pinball-audiovisual-prototype) by Kate Smith
