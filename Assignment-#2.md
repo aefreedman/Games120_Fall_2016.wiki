@@ -27,3 +27,5 @@ NOTE to ARRON: link broken, check web file I sent via slack - Adnan
 [Hellstorm Breakout] (https://detmarsontsao.itch.io/hellstorm-breakout) by Detmarson Tsao
 
 [knightbash] (https://tfinz.itch.io/knightbash) by Tyler Finley
+
+[RoadieHero] (https://nichow.itch.io/roadie-hero) by Nick Garcia
