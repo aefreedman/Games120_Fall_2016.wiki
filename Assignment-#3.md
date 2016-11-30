@@ -12,3 +12,5 @@
 [The Quarterly War] (https://srl447.itch.io/the-quarterly-war-fin) by Sam Leiman
 
 [BIT SLASH] (https://yungobama.itch.io/bit-slash-) by Adnan Y. Mutee
+
+[Hellstorm Breakout] (https://detmarsontsao.itch.io/hellstorm-breakout) by Detmarson Tsao
