@@ -22,3 +22,5 @@
 [Cannon Crash](https://miniruss.itch.io/cannoncrash) by Matthew Russo
 
 [Star Chasing!](https://bellob.itch.io/star-chasing) by Benjamin Bello
+
+[knightbash](https://tfinz.itch.io/knightbash-2) by Tyler Finley
