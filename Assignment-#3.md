@@ -14,3 +14,5 @@
 [BIT SLASH] (https://yungobama.itch.io/bit-slash-) by Adnan Y. Mutee
 
 [Hellstorm Breakout] (https://detmarsontsao.itch.io/hellstorm-breakout) by Detmarson Tsao
+
+[Jewel Pinball] (https://katesmith.itch.io/jewel-pinball-assignment-3-edition) by Kate Smith
