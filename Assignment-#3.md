@@ -16,3 +16,5 @@
 [Hellstorm Breakout] (https://detmarsontsao.itch.io/hellstorm-breakout) by Detmarson Tsao
 
 [Jewel Pinball] (https://katesmith.itch.io/jewel-pinball-assignment-3-edition) by Kate Smith
+
+[Rapid Fire](https://tarikz.itch.io/rapid-fire) by Tarik Zulfikarpasic
