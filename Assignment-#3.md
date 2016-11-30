@@ -18,3 +18,5 @@
 [Jewel Pinball] (https://katesmith.itch.io/jewel-pinball-assignment-3-edition) by Kate Smith
 
 [Rapid Fire](https://tarikz.itch.io/rapid-fire) by Tarik Zulfikarpasic
+
+[Cannon Crash](https://miniruss.itch.io/cannoncrash) by Matthew Russo
