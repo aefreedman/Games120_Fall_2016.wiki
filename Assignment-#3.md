@@ -28,3 +28,5 @@
 [Dashformer](https://sjtre.itch.io/dashformer) by Samuel Hill
 
 [Roadie Hero](https://nichow.itch.io/roadie-hero-3rd-pass) by Nick Garcia
+
+[Self Esteem Simulator](https://cat-efalls.itch.io/self-esteem-simulator) by Caitlin Falls
