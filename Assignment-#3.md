@@ -9,6 +9,6 @@
 
 [it is going to rain tonight] (https://je1067.itch.io/it-is-going-to-rain-tonight-final1) by Jeremy Eckl
 
-[The Quarterly War] (https://srl447.itch.io/the-quarterly-war-fin)
+[The Quarterly War] (https://srl447.itch.io/the-quarterly-war-fin) by Sam Leiman
 
 [BIT SLASH] (https://yungobama.itch.io/bit-slash-) by Adnan Y. Mutee
